@@ -1,6 +1,6 @@
 # Welcome to the thecloudleaders Wiki Page!..
 About Amazon Webservices,
-The Rapid growth of Amazon Webservices(AWS) as a strategic platform for many Fortune 500 companies has been truly remarkable. This has increased the demand for AWS Trained and Certified professionals demand in the IT industry. We thecloudleaders are committed to provide world class AWS training and build a pool of AWS trained and Certified resources.
+The Rapid growth of Amazon Webservices(AWS) as a strategic platform for many Fortune 500 companies has been truly remarkable. This has increased the demand for AWS Trained and Certified professionals in the IT industry. We thecloudleaders are committed to provide world class AWS training and build a pool of AWS trained and Certified professionals.
 
 ### About Us
 * We take care of Amazon Webservices Corporate and Online training
